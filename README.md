@@ -3,7 +3,7 @@
 
 Give this pipeline a camera image of a satellite and it draws a box around it, estimates how it is turned, and estimates how far away it is. It's a software project, run entirely in simulation, and it is inspired by NASA's Pose Bowl challenge (run by DrivenData).
 
-![Pipeline output on held-out synthetic images](figures/demo_grid.png)
+![Pipeline output on held-out synthetic images](demo_grid.png)
 
 *Held-out test images picked at the 10th, 30th, 50th, 70th and 90th percentile of orientation error, plus the worst case. Yellow is the detector box, white axes are the true orientation, colored axes are the prediction. The worst case is a missed detection: the box landed in the corner of the frame, nowhere near the satellite.*
 
