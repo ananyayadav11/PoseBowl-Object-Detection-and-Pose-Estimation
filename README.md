@@ -69,11 +69,10 @@ That matches what the competition found: only 8 teams beat the stationary baseli
 
 ## Repo layout
 
-- `notebooks/01_detection.ipynb`: the YOLOv8 detector (Track 1)
-- `notebooks/02_pose_experiments.ipynb`: SIFT, the pair network, the in-plane test and the first orientation model, kept because the negative results above come from here
-- `notebooks/03_final_pipeline.ipynb`: the final orientation model, detector crops, translation, timing and the demo figure
-- `figures/`: the demo grid
-- `docs/`: the full project document, with every number explained
+- `detection_track.ipynb`: the YOLOv8 detector (Track 1)
+- `track2_Part1.ipynb`: the pose experiments (SIFT, the pair network, the in-plane test, the first orientation model), kept because the negative results above come from here
+- `track2_finalPipeline.ipynb`: the final orientation model, detector crops, translation, timing and the demo figure
+- `demo_grid.png`: the demo figure
 
 ## Reproducing it
 
