@@ -81,7 +81,7 @@ The notebooks were written in Google Colab with a free T4 GPU. If you run the fi
 1. Download the data (links below). SPEED is about 10 GB.
 2. Load the detector **before** building the TensorFlow model in the same session. TensorFlow grabs most of the GPU memory, and YOLO then runs out of memory.
 3. Don't rerun the cells in `02_pose_experiments` that make a new train/test split. The weights are only valid for the split they were trained on, so I saved the splits as `.npy` files.
-4. Weights are too big for GitHub: the orientation model is about 485 MB and is hosted here: **[LINK]**. The YOLO checkpoint is about 22 MB: **[LINK]**.
+4. The weights are too big for GitHub (the orientation model is about 485 MB, the YOLO checkpoint about 22 MB), so they aren't in this repo. They're available on request.
 
 ## Data and credits
 
